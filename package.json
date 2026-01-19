@@ -1,0 +1,14 @@
+{
+  "name": "ups-cert-bot",
+  "version": "1.0.0",
+  "description": "United Paws Shelter Certificate Telegram Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^0.26.0",
+    "pdfkit": "^0.13.0",
+    "telegraf": "^4.7.0"
+  }
+}
